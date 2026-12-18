@@ -1,0 +1,6 @@
+{
+  "name": "Miller's Towing & Roadside — 24/7 Dispatch",
+  "description": "24/7 emergency towing, flatbed transport, winching, and roadside assistance in Columbus, OH. Average 25-minute arrival with upfront quotes. Call (614) 555-0194.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
